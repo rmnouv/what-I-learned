@@ -16,14 +16,14 @@ There is also an `html` folder. It has an HTML version of every notebook, so I c
 
 | # | Notebook | What it covers |
 |---|---|---|
-| 0a | [EDA](0_a_eda.ipynb) | Exploratory data analysis. Distributions, correlations, and finding problems before modeling. |
-| 0b | [Preprocessing](0_b_preprocessing.ipynb) | Cleaning, scaling, encoding, imputation, and feature engineering. |
-| 0c | [ETL](0_c_etl.ipynb) | Extract, transform, load. Reading different sources and building data pipelines. |
-| 0d | [Statistical Tests](0_d_statistical_tests.ipynb) | Hypothesis testing. t-tests, chi-square, ANOVA, p-values, effect sizes. |
-| 0e | [Information Theory](0_e_information_theory.ipynb) | Entropy, cross-entropy, KL divergence, mutual information, ELBO, EM. |
-| 0f | [Graph Theory](0_f_graph_theory.ipynb) | Graphs, traversal, centrality. The structures behind PGMs and Graph RAG. |
-| 0g | [Optimization](0_g_optimization.ipynb) | Convex optimization. Gradient descent, Newton, L-BFGS, KKT, duality. |
-| 0h | [Deep Learning Optimization](0_h_dl_optimization.ipynb) | DL optimizers. SGD, momentum, Adam, AdamW, init, schedules, BatchNorm. |
+| 0a | [EDA](00_a_eda.ipynb) | Exploratory data analysis. Distributions, correlations, and finding problems before modeling. |
+| 0b | [Preprocessing](00_b_preprocessing.ipynb) | Cleaning, scaling, encoding, imputation, and feature engineering. |
+| 0c | [ETL](00_c_etl.ipynb) | Extract, transform, load. Reading different sources and building data pipelines. |
+| 0d | [Statistical Tests](00_d_statistical_tests.ipynb) | Hypothesis testing. t-tests, chi-square, ANOVA, p-values, effect sizes. |
+| 0e | [Information Theory](00_e_information_theory.ipynb) | Entropy, cross-entropy, KL divergence, mutual information, ELBO, EM. |
+| 0f | [Graph Theory](00_f_graph_theory.ipynb) | Graphs, traversal, centrality. The structures behind PGMs and Graph RAG. |
+| 0g | [Optimization](00_g_optimization.ipynb) | Convex optimization. Gradient descent, Newton, L-BFGS, KKT, duality. |
+| 0h | [Deep Learning Optimization](00_h_dl_optimization.ipynb) | DL optimizers. SGD, momentum, Adam, AdamW, init, schedules, BatchNorm. |
 
 ## Block 1, Supervised Learning and Classical Models
 
